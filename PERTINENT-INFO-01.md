@@ -14,6 +14,13 @@
 
 
 
+![rope walking bot 2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDKHItzks0zZRgVCNIGQG8Oz0Dpm5DE_kFZg&usqp=CAU)
+
+
+
+
+
+
 
 
 
