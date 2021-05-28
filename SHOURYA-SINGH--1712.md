@@ -1,6 +1,7 @@
 # SHOURYA SINGH
 ## ROLL NO.- 1712
 ### TEAM 09
+ROPE WALKING BOT PERTINENT INFORMATION
 
 |SI NO.| LINK ADDRESS | LIST OF PRODUCT FEARTURES, WHAT ALL IT DOES | MECHANICAL COMPONENTS| ELECTRONIC COMPONENTS|
 |------|--------------|---------------------------------------------|----------------------|----------------------|
