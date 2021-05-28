@@ -1,7 +1,7 @@
 # AKASH ARYAN
 ## ROLL NO.- 1706
-###  ROPE WALKING BOT 
-PERTINENT INFORAMTION
+### TEAM 09
+
 
 |SI NO.| LINK ADDRESS| LIST OF PRODUCT FEATURES.| MECHANICAL COMPONENT | ELECTRICAL COMPONENT|
 |------|-------------|--------------------------|----------------------|---------------------|
