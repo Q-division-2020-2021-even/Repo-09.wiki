@@ -1,6 +1,7 @@
 # PRANSHU KUMAR
 ## ROLL NO.- 1731
 ### TEAM 09
+ROPE WALKING BOT PERTINENT INFORMATION
 
 | SI NO.| LINK ADDRESS | LIST THE PRODUCT FEATURES, WHAT ALL IT DOES| MECHANICAL COMPONENTS| ELECTRONIC COMPONENTS |
 |-------|--------------|--------------------------------------------|----------------------|-----------------------|
