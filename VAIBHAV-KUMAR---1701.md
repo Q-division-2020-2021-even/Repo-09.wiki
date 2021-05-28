@@ -1,6 +1,7 @@
 # VAIBHAV KUMAR
 ## ROLL NO. - 1701
 ### TEAM- 09
+ROPE WALKING BOT PERTINENT INFORMATION
 
 |SI no.| link address | list the product features, what all it does| Mechanical components | Electronic components|
 |------|--------------|--------------------------------------------|-----------------------|----------------------|
