@@ -9,6 +9,7 @@ ROPE WALKING BOT PERTINENT INFORMATION
 | 02 |https://www.youtube.com/watch?v=kLzgBmsN5e8|       |The mechanical components used are Ice-creams sticks ,glue,metal and fibre frames, ropes , wires etc|The electronics components used are DC motors, Batteries,,  LED bulbs , servo motors, actuators|
 
 ![rope walking bot 4](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkzIAyajshR0UZLQORCEtGnsSfJBED-K0iWC2LFJH1fM2Jeob8l7VMly7G19kZVrChCvY&usqp=CAU)
+![rope walking 5](https://i.ytimg.com/vi/kLzgBmsN5e8/maxresdefault.jpg)
 
 
 
