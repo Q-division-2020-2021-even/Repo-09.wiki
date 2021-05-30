@@ -1,0 +1,38 @@
+# TASK B.1
+## ROPE WALKING BOT
+### TEAM 09
+
+TABLE 1 . CLIENT INTERACTION
+ 
+| FRAME A QUESTION AND ASK YOUR PARTNER | WRITE ANSWER | WRITE O/F/C|
+|---------------------------------------|--------------|------------|
+|1. What should be the size of the bot?| less then 1ft x 1ft x 1ft| C |
+|2. Do you want the bot to  climb vertically or horizontally ?| Horizontally | O|
+| 3. What should be the load holding capacity of the bot ?| Maximum 1 kg | C |
+| 4. What is your budget for the rope walking bot ?| As less as possible | O|
+| 5. What should be the weight of the bot ?| Under 2 kg | C |
+| 6. Is there any specific speed requirements ?| Faster the better | F |
+| 7. Do you want the bot to move in both the directions ?| Yes | F |
+| 8. Where do you want to use the robot ?| Indoor | O |
+|9. Do you want it to look attractive ?| Yes | O |
+| 10. How would you like to give power to the bot by battery or electricity ?|Battery | F |
+
+Pick the answers from the Objective and add them here.
+
+| NUMBERS | OBJECTIVES ( picked answers marked with O) | GUIDE REVIEW |
+| 01| The robot should walk horizontally on the rope.| 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
