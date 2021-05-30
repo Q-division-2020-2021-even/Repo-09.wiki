@@ -11,6 +11,7 @@ TABLE 1. CLIENT INTERACTION
 | 4.Capable of moving both vertical and horizontal ? | Both Vertical and Horizontal | O |
 | 5. Any other features you need to add to the bot ? | It should indicate fancy light when the rope ends.| F |
 | 6. It should be light weight or heavy ? | Light weight| O|
+| 7. The bot should be controlled by remote or automatically controlling ? | 
 
 
 
