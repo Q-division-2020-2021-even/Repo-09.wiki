@@ -37,8 +37,10 @@ Pick the answers of Constraint from TABLE 1 and add them here.
 Pick the answers of Function from TABLE 1 and add them here .
 
 | NUMBER | FUNCTIONS ( picked answers marked F ) | GUIDE REVIEW |
+|--------|---------------------------------------|--------------|
 | 01 |   The robots should be as fast as possible . | C1 |
-| 02 | 
+| 02 |   The robot should move  in both direction | C2 |
+| 03|    The robot will be battery powered | C3 |
  
 
 
