@@ -9,3 +9,6 @@ ROPE WALKING BOT PERTINENT INFORMATION
 |02|https://www.youtube.com/watch?v=pgtKwCLNf2Y |              |The mechanical components used are -:Ice-creams sticks ,glue,metal and fibre frames, ropes , wires etc |The Electronic component used is a DC motor, connecting wires, battery and a switch to turn on and off the robot.|
 
 
+![rope walking bot]https://in.images.search.yahoo.com/yhs/search;_ylt=AwrwJU3pr7Ng1yQAU7cO9olQ;_ylu=c2VjA3NlYXJjaARzbGsDYnV0dG9u;_ylc=X1MDMTM1MTIxODcwMgRfcgMyBGFjdG4DY2xrBGNzcmNwdmlkA3Z1aUd4akV3TGpLUXJVSlFYX25KLmdQM05ETXVNZ0FBQUFETzlZeUIEZnIDeWhzLXN6LTAwMgRmcjIDc2EtZ3AEZ3ByaWQDYTYzZENKMXBSSDJfbGJkZ0xfdXR0QQRuX3N1Z2cDMARvcmlnaW4DaW4uaW1hZ2VzLnNlYXJjaC55YWhvby5jb20EcG9zAzAEcHFzdHIDBHBxc3RybAMEcXN0cmwDMjIEcXVlcnkDcm9wZSUyMHdhbGtpbmclMjByb2JvdAR0X3N0bXADMTYyMjM4ODcyMA--?p=rope+walking+robot&fr=yhs-sz-002&fr2=sb-top-in.images.search&ei=UTF-8&n=60&x=wrt&type=type80200-1844119458&hsimp=yhs-002&hspart=sz&param1=1679206904#id=1&iurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQ6Hnacpdfyw%2Fmaxresdefault.jpg&action=click
+
+
