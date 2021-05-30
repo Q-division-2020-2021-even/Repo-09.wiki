@@ -11,4 +11,4 @@
 | 03 |  The speed should be maximize or minimise by the user needs|02 | UNIQUE | 
 | 04 |  The bot should automatically stops when the rope ends.|02 | UNIQUE | 
 | 05 |  The movement will be controlled by the user. | 01 | COMMON | 
-| 06 |    The robot should move  in forward|01 | UN
+| 06 |    The robot should move  in forward|01 | UNIQUE |
