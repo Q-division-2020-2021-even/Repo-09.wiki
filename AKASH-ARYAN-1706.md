@@ -12,10 +12,7 @@ ROPE WALKING BOT PERTINENT INFORMATION
 
 
 
-
-![ROPE WALKING BOT](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FpgtKwCLNf2Y%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DpgtKwCLNf2Y&tbnid=b015MVV1rarvoM&vet=12ahUKEwjdsM2jp_PwAhVRxXMBHXS2CBgQMygAegUIARCTAQ..i&docid=yd9QRLfkLKgD1M&w=1280&h=720&q=ROPE%20WALKING%20BOT%20IMAGES&ved=2ahUKEwjdsM2jp_PwAhVRxXMBHXS2CBgQMygAegUIARCTAQ)
-
-
+![BOT](https://www.google.com/imgres?imgurl=http%3A%2F%2Fjeffkahl.weebly.com%2Fuploads%2F5%2F3%2F6%2F2%2F53626753%2F6884170_orig.jpg&imgrefurl=http%3A%2F%2Fjeffkahl.weebly.com%2Farchive-projects.html&tbnid=73BiBrQ-WY1hxM&vet=12ahUKEwjd0cTbp_PwAhX2MbcAHd9KBK8QMygDegQIARB3..i&docid=HaW168G68JCYZM&w=1066&h=800&q=ROPE%20WALKING%20BOT&ved=2ahUKEwjd0cTbp_PwAhX2MbcAHd9KBK8QMygDegQIARB3)
 
 
 
