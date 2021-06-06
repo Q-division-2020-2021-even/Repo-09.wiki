@@ -1,1 +1,0 @@
-[ROPE WALKING BOT](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FpgtKwCLNf2Y%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DpgtKwCLNf2Y&tbnid=b015MVV1rarvoM&vet=12ahUKEwjs3frulvPwAhWwK7cAHaOiDb8QMygAegUIARChAQ..i&docid=yd9QRLfkLKgD1M&w=1280&h=720&q=ROPE%20WALKING%20BOT%20IMAGES&ved=2ahUKEwjs3frulvPwAhWwK7cAHaOiDb8QMygAegUIARChAQ)
