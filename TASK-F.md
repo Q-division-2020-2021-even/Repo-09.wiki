@@ -4,4 +4,6 @@
 
 Combined Problem definition for both users
 
-Design a rope walking bot that will walk horizontally on the rope in both forward and backward directions. The bot should be powered by a battery and its movement will be controlled by the user. The bot should be under 2kg of weight and should carry a load of about 1kg. The dimensions of the bot should not exceed (2*2*2)ft^3. It should indicate when the rope ends . The bot should look attractive and work in an indoor environment. The bot should automatically stop at the endpoint of the rope.
+
+Design a battery-powered rope walking bot which should look attractive and is user-friendly. The bot should walk horizontally on the rope and will be used in indoor environments. The movement of the bot will be controlled by the user and it should move in both forward and backward directions. The bot should automatically stop at the end of the rope and should alert the user. The dimensions and weight of the bot should not exceed (2*2*2)ft^3 and 2kg respectively. The bot should carry a load of about 1kg and the budget should not exceed Rs 4000.
+
