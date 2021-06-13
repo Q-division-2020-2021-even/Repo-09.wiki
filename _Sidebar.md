@@ -26,8 +26,8 @@
 # Activity
  
 - [**Activity 1**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-1)
-- [**Activity 2**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-2)
-- [**Activity 3**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-3)
+- [**Activity 2(Function Tree)**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-2)
+- [**Activity 3(Morphological Chart)**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-3)
 - [**Activity 4**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-4)
 
 ---
