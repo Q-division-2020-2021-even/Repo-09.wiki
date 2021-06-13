@@ -33,7 +33,7 @@
 ---
 # Concepts
 
-[Concepts](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/CONCEPTS)
+[Concepts(Sketches)](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/CONCEPTS)
 
 
 
