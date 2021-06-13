@@ -20,7 +20,7 @@
 - [**Task C**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-C)
 - [**Task D**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-D)
 - [**Task E**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-E)
-- [**Task F**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-F)
+- [**Task F(Problem Defination)**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-F)
 
 ---
 # Activity
