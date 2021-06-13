@@ -1,5 +1,3 @@
-# Rope Walking Bot
-
 # Team Detail
 
 [**Team 09 Detail**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TEAM-09-DETAILS)
