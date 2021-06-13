@@ -34,6 +34,4 @@
 # Concepts
 
 [Concepts(Sketches)](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/CONCEPTS)
-
-
-
+[Conept Selection](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Concept-Selection)
