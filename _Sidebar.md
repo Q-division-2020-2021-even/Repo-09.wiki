@@ -1,0 +1,39 @@
+# Team Detail
+
+[**Team 09 Detail**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TEAM-09-DETAILS)
+
+---
+# Team Member
+
+- [**Shourya**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/SHOURYA---1712)
+- [**Akash Aryan**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/AKASH-ARYAN-1706)
+- [**Pranshu Kumar**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/PRANSHU-KUMAR--1731)
+- [**Vaibhav Kumar**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/VAIBHAV-KUMAR---1701)
+- [**Ashish Kumar Singh**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ASHISH-KUMAR-SINGH-1735)
+
+---
+# Task
+
+- [**Task A**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-A)
+- [**Task B1**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-B.1)
+- [**Task B2**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-B.2)
+- [**Task C**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-C)
+- [**Task D**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-D)
+- [**Task E**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-E)
+- [**Task F**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-F)
+
+---
+# Activity
+ 
+- [**Activity 1**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-1)
+- [**Activity 2**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-2)
+- [**Activity 3**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-3)
+- [**Activity 4**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-4)
+
+---
+# Concepts
+
+[Concepts](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/CONCEPTS)
+
+
+
