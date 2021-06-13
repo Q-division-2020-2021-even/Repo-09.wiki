@@ -1,6 +1,9 @@
-# PRANSHU KUMAR
-## ROLL NO.- 1731
-### TEAM 09
+#PRANSHU KUMAR
+
+##ROLL NO.- 1731
+
+###TEAM 09
+
 ROPE WALKING BOT PERTINENT INFORMATION
 
 | SI NO.| LINK ADDRESS | LIST THE PRODUCT FEATURES, WHAT ALL IT DOES| MECHANICAL COMPONENTS| ELECTRONIC COMPONENTS |
@@ -10,12 +13,9 @@ ROPE WALKING BOT PERTINENT INFORMATION
 
 
 
-![Rope Walking Bot](https://i.ytimg.com/vi/Q6Hnacpdfyw/maxresdefault.jpg)
+{{https://i.ytimg.com/vi/Q6Hnacpdfyw/maxresdefault.jpg|Rope Walking Bot}}
 
 
 
-![Rope Walking Robot](https://cdn.thingiverse.com/assets/53/28/f7/3b/27/featured_preview_DSCN1311.JPG)
-
-
-
+{{https://cdn.thingiverse.com/assets/53/28/f7/3b/27/featured_preview_DSCN1311.JPG|Rope Walking Robot}}
 
