@@ -26,7 +26,7 @@
 | Score (-) | | 4 | 0 | 0 | 28  | 42 |
 | Total |  | 35 | 58 | 0  | -15 | -25 |
 
-### JUSTIFICATION OF THE SCORE GIVEN 
+### JUSTIFICATION OF THE SCORES GIVEN 
 
 | CONCEPT NO. | OBJECTIVE | SCORE ALLOCATED | JUSTIFICATION OF THE SCORE | 
 |-------------|-----------|-----------------|----------------------------|
