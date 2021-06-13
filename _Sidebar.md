@@ -3,7 +3,7 @@
 [**Team 09 Detail**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TEAM-09-DETAILS)
 
 ---
-# Team Member Pertinent information
+# Team Member(Gathering Pertinent Information)
 
 - [**Shourya**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/SHOURYA---1712)
 - [**Akash Aryan**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/AKASH-ARYAN-1706)
@@ -23,7 +23,7 @@
 - [**Task F(Problem Defination)**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TASK-F)
 
 ---
-# Activity
+# Activity(Concept Generation)
  
 - [**Activity 1**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-1)
 - [**Activity 2(Function Tree)**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-2)
