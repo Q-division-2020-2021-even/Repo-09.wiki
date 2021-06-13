@@ -3,7 +3,7 @@
 [**Team 09 Detail**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/TEAM-09-DETAILS)
 
 ---
-# Team Member
+# Team Member Pertinent information
 
 - [**Shourya**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/SHOURYA---1712)
 - [**Akash Aryan**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/AKASH-ARYAN-1706)
