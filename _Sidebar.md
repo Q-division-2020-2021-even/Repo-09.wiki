@@ -34,5 +34,5 @@
 # Concept Selection
 
 - [**Concepts(Sketches)**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/CONCEPTS)
-- [**Concept Selection**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Concept-Selection)
 - [**Pugh Chart**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Pugh-Chart)
+- [**Justification**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Concept-Selection)
