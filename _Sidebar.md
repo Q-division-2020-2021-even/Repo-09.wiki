@@ -25,7 +25,7 @@
 ---
 # Activity(Concept Generation)
  
-- [**Activity 1**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-1)
+- [**Activity 1(List of function)**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-1)
 - [**Activity 2(Function Tree)**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-2)
 - [**Activity 3(Morphological Chart)**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-3)
 - [**Activity 4(Concept table)**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/ACTIVITY-4)
