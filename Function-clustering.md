@@ -12,7 +12,10 @@
 * Indication Unit
 * Loading Unit
 
-| Moving Unit |	With Indication Unit |	With Loading unit |
+***
+
+
+| Moving Unit | With Indication Unit | With Loading unit |
 |-------------|----------------------|--------------------|
 | Material Interaction | ❌ | ✔ |
 | Data Interaction | ✔ | ❌ |
