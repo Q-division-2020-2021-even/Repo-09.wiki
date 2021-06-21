@@ -1,1 +1,15 @@
 ## Function clustering
+					
+| MOVEMENT | INDICATION | LOAD |
+|----------|------------|------|	
+| CONTROL THE BOT | ALERT AFTER REACHING THE END | HOLD THE LOAD IN THE CONTAINER |	
+| MOVE IN HORIZONTAL DIRECTION | LED LIGHT INDICATION |	OPEN THE CONTAINER LID |	
+| MOVE IN VERTICLE DIRECTION | IR SENSOR DETECTION | CLOSE THE CONTAINER LID |	
+| 5 GEAR ASSEMBLY | | |					
+						
+						
+						
+						
+						
+						
+		 
