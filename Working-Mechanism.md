@@ -1,0 +1,1 @@
+### In this video, we are trying to demonstrate the working mechanism of the Rope Walking bot on the platform of Linkage software.
