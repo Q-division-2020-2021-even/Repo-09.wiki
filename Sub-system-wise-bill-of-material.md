@@ -30,3 +30,7 @@
 | 2. | IR SENSOR | - | - | 1 |
 | 3. | FACE OF BOT | (4.5 X 4.5 X 3)inch | Acrylic Sheet | 1 | 
  
+***
+
+
+***
