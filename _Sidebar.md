@@ -50,7 +50,7 @@
 - [**Sub system-wise 3D modeling**]()
 - [**Sub system-wise Flow chart**]()
 - [**Sub system-wise circuit diagram**]()
-- [**Sub system-wise bill of materials**]()
+- [**Sub system-wise bill of materials**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Sub-system-wise-bill-of-material)
 ## System Integration
 - [**3D Model**]()
 - [**Flow Chart**]()
