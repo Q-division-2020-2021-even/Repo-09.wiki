@@ -44,3 +44,17 @@
 - [**Function clustering and identification of subsystems**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Function-clustering)
 - [**Working Mechanism of Bot**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Working-Mechanism)
 
+---
+# Modeling
+## Subsystem deliverables
+- [**Sub system-wise 3D modeling**]()
+- [**Sub system-wise Flow chart**]()
+- [**Sub system-wise circuit diagram**]()
+- [**Sub system-wise bill of materials**]()
+## System Integration
+- [**3D Model**]()
+- [**Flow Chart**]()
+- [**Circuit Diagram**]()
+- [**Bill of Materials**]()
+
+---
