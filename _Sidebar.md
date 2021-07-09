@@ -55,6 +55,6 @@
 - [**3D Model**]()
 - [**Flow Chart**]()
 - [**Circuit Diagram**]()
-- [**Bill of Materials**]()
+- [**Bill of Materials**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Bill-of-material)
 
 ---
