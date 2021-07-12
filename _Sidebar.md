@@ -49,7 +49,7 @@
 ## Subsystem deliverables
 - [**Sub system-wise 3D modeling**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/subsystem-wise-3D-Model)
 - [**Sub system-wise Flow chart**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Subsystem-wise-flow-chart)
-- [**Sub system-wise circuit diagram**]()
+- [**Sub system-wise circuit diagram**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/subsystem-wise-Circuit)
 - [**Sub system-wise bill of materials**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Sub-system-wise-bill-of-material)
 ## System Integration
 - [**3D Model**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/3D-MODEL)
