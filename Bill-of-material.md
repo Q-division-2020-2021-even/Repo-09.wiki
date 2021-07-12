@@ -1,21 +1,21 @@
 # Bill Of Material
 | SL. NO. | PART | DESCRIPTION | MATERIAL | QUANTITY |
 |-----------|------|-------------|-------------|------|
-| 1. | GEAR | D=1.5 inch, Teeth=45 | Acrylic Sheet | 4 | 
-| 2. | GEAR | D=1 inch, Teeth=45 | Acrylic Sheet | 1 | 
-| 3. | ARMS | L=203.2 mm B=14 mm H=7 mm | Acrylic Sheet | 4 | 
+| 1. | GEAR | D=1.5 inch, Teeth=45 | PBT Plastic | 4 | 
+| 2. | GEAR | D=1 inch, Teeth=45 | PBT Plastic | 1 | 
+| 3. | ARMS | L=203.2 mm B=14 mm H=7 mm | PBT Plastic | 4 | 
 | 4. | OUTER WHEEL | D=38.1 mm | Acrylic Sheet | 4 |
-| 5. | GEARS HOUSING | (8 X 1 X 3) inch | Acrylic Sheet | 1 | 
+| 5. | GEARS HOUSING | (8 X 1 X 3) inch | PBT Plastic | 1 | 
 | 6. | AXLE LARGE | L=5.5 inch, D=6 mm | STEEL | 2 | 
 | 7. | AXLE SMALL | L=2 inch, D=6 mm | STEEL | 3 | 
 | 8. | BEARING | Rout=5 mm, Rin=3 mm, T=6 mm | STEEL | 4 | 
 | 9. | DC MOTOR | 12V 10rpm | - | 1 |  
-| 10. | STORAGE CONTAINER | (4.5 x 4.5 x 3)inch | Plastic | 1 | 
-| 11. | MAIN CONTAINER | (10 x 4.5 x 4.5)inch, t=4 mm | Acrylic Sheet | 1 |
+| 10. | STORAGE CONTAINER | (4.5 x 4.5 x 3)inch | PBT Plastic | 1 | 
+| 11. | MAIN CONTAINER | (10 x 4.5 x 4.5)inch, t=4 mm | PBT Plastic | 1 |
 | 12. | SERVO MOTOR | 5gm-cm 360 degree | - | 1 |  
 | 13. | LED | - | - | 3 | 
 | 14. | IR SENSOR | - | - | 1 |
-| 15. | FACE OF BOT | (4.5 X 4.5 X 3)inch | Acrylic Sheet | 1 | 
+| 15. | FACE OF BOT | (4.5 X 4.5 X 3)inch | PBT Plastic | 1 | 
 | 16. | MICRO CONTROLLER | ATmega328P. | ARDUINO UNO | 1 |
 | 17. | CONNECTING WIRES | - | - | - | 
 ***
