@@ -2,6 +2,6 @@
 ![loading](https://github.com/Q-division-2020-2021-even/Repo-09/blob/main/LOADING%20PART.JPG)
 
 ***
-![movement](https://github.com/Q-division-2020-2021-even/Repo-09/blob/main/movement.JPG)
+![movement](https://github.com/Q-division-2020-2021-even/Repo-09/blob/main/movement%20vaibhab'.JPG)
 
 ***
