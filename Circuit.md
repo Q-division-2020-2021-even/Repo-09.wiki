@@ -1,1 +1,1 @@
-![circuit](https://github.com/Q-division-2020-2021-even/Repo-09/blob/main/circuit%20new.JPG)
+![circuit](https://github.com/Q-division-2020-2021-even/Repo-09/blob/main/overall%20circuit%20new.JPG)
