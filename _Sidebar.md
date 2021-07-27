@@ -45,7 +45,7 @@
 - [**Working Mechanism of Bot**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Working-Mechanism)
 
 ---
-# Modeling
+# Virtual Implementation
 ## Subsystem deliverables
 - [**Sub system-wise 3D modeling**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/subsystem-wise-3D-Model)
 - [**Sub system-wise Flow chart**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Subsystem-wise-flow-chart)
@@ -56,6 +56,6 @@
 - [**Flow Chart**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Overall-flow-chart)
 - [**Circuit Diagram**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Circuit)
 - [**Bill of Materials**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Bill-of-material)
-- [**Motor Sizing and Battery Sizing**]()
+- [**Motor Sizing and Battery Sizing**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Motor-sizing-and-Battery-Sizing)
 
 ---
