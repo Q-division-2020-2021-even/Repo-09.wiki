@@ -57,5 +57,6 @@
 - [**Circuit Diagram**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Circuit)
 - [**Bill of Materials**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Bill-of-material)
 - [**Motor Sizing and Battery Sizing**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/Motor-sizing-and-Battery-Sizing)
+- [**Individual parts of 3D model and assembly files**](https://github.com/Q-division-2020-2021-even/Repo-09/wiki/3D-MODEL-INDIVIDUAL-PARTS-AND-ASSEMBLY)
 
 ---
