@@ -1,1 +1,1 @@
-![flow chart](https://github.com/Q-division-2020-2021-even/Repo-09/blob/main/rope%20walking%20bot1.png)
+![flow chart](https://github.com/Q-division-2020-2021-even/Repo-09/blob/main/rope%20walking%20bot%20floww.png)
